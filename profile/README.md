@@ -15,11 +15,11 @@ Our [os-tools](https://github.com/aerynOS/os-tools):
 - moss - system state & package manager
 - boulder - moss-format build tool
 
-Our [infrastructure](https://github.com/aerynOS/infra) tooling:
+Our other tooling:
 
-- summit - build controller and web dashboard
-- vessel - repo manager
-- avalanche - build worker middleware
+- [ent](https://github.com/aerynOS/ent) - package update checker
+- [blsforme](https://github.com/aerynOS/blsforme) - BLS compatible distro kernel management
+- [lichen-installer](https://github.com/aerynOS/lichen-installer) - aerynOS installer
 
 Written in Rust and currently in active development to flesh out features and capabilities.
 
@@ -39,7 +39,7 @@ For the curious amongst you, you can head over to our recipes repository to find
 
 - [Homepage](https://aerynos.com): Main website
 - [Discussions](https://aerynos.discourse.group/): Join in the discussion
-- [Onboarding Instructions](https://github.com/aerynOS/os-tools/#onboarding): Get started with aerynOS development.
+- [On-boarding Instructions](https://github.com/aerynOS/os-tools/#onboarding): Get started with aerynOS development.
 - [Contributor agreement](https://gist.github.com/ikeycode/788ff52526114f67a9bab3304f7f1134)
 
 ## 🔗 Donations
