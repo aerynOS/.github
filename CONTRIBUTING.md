@@ -1,5 +1,3 @@
-Thanks for your interest in contributing to aerynOS.
-
 # Table of Contents
 
 - [Getting Help](#getting-help)
@@ -10,8 +8,11 @@ Thanks for your interest in contributing to aerynOS.
 - [Submitting Code](#submitting-code)
   - [Coding Style](#coding-style)
   - [Submitting PRs](#submitting-prs)
+  - [Trusted Contributor Status](#trusted-contributor-status)
 - [LLM Contributions](#llm-contributions)
   - [Project-related use of LLMs](#project-related-use-of-llms)
+
+Thanks for your interest in contributing to aerynOS.
 
 # Getting Help
 
@@ -31,16 +32,14 @@ All discussion takes place in the [aerynOS Zulip organization](https://aerynos.z
 
 Please note that while the Zulip channels are publicly viewable, the aerynOS team has implemented a role-based system to determine who can take part in certain channels. 
 
-Everyone who has joined the Zulip server will be able to engage in our "General - Public" channels. Those who have demonstrated their interest in contributing to the project will subsequently be granted access to the "Trusted Contributor" role, which will allow them to take part in the "Development", " Documentation", "Web Development", and "Packaging" channels.
+Everyone who has joined the Zulip server will be able to engage in our "General - Public" channels. Those who have demonstrated their interest in contributing to the project will subsequently be granted access to the "Trusted Contributor" role subject to the requirements detailed below, which will allow them to take part in the "Development", " Documentation", "Web Development", and "Packaging" channels.
 
 # Ways to Contribute Beyond Code
 Contributions are not limited to code. We welcome help with documentation, translations, testing, user feedback, design, and community support. If you’re unsure where to start, ask in the General Zulip channel.
 
 # Reporting Issues
 
-If you find any bugs, inconsistencies or other problems, feel free to submit
-a GitHub issue on the appropriate repository.
-If you’re unsure which repository is appropriate, ask in the General Zulip channel or open the issue where it seems most relevant, we can move it if needed.
+If you find any bugs, inconsistencies or other problems, feel free to submit a GitHub issue on the appropriate repository. If you’re unsure which repository is appropriate, ask in the General Zulip channel or open the issue where it seems most relevant, we can move it if needed.
 
 If you run into problems getting started, let us know, improving the contributor experience is important to us. Please search for existing issues before opening a new one.
 
@@ -52,16 +51,11 @@ Ready to contribute code? The following guidelines should help you get started.
 
 Follow the existing coding style and patterns used in the repository.
 
-We use [rustfmt] to ensure consistent code formatting and [clippy]
-to catch common mistakes not caught by the compiler
-as well as enforcing a few custom code style choices.
+We use [rustfmt] to ensure consistent code formatting and [clippy] to catch common mistakes not caught by the compiler as well as enforcing a few custom code style choices.
 
-Before committing your changes, run `cargo fmt` to format the code
-(if your editor / IDE isn't set up to run it automatically),
-and `cargo clippy --workspace` to run lints.
+Before committing your changes, run `cargo fmt` to format the code (if your editor / IDE isn't set up to run it automatically), and `cargo clippy --workspace` to run lints.
 
-Sometimes, you may see lints that are unrelated to the code you modified.
-You can ignore those, or try to fix them as a separate contribution.
+Sometimes, you may see lints that are unrelated to the code you modified. You can ignore those, or try to fix them as a separate contribution.
 
 [rustfmt]: https://github.com/rust-lang/rustfmt#readme
 [clippy]: https://github.com/rust-lang/rust-clippy#readme
@@ -72,10 +66,23 @@ Once you're ready to submit your code, create a pull request, and one of our mai
 
 Reviews may take some time depending on maintainer availability. Once your PR has passed review, a maintainer will merge it and you're done! 🎉
 
+## Trusted Contributor status
+
+The more you engage with the project, the more aerynOS Staff and Trusted Maintainers will be able to assess your capabilities against our prerequisite requirements for being able to formally submit code to our repositories.
+
+We believe that for aerynOS to be successful, it should be built by people who understand and care about the work they are doing. We aim to make engaging with aerynOS as straightforward as possible. However, we do have certain requirements to ensure the quality of code contributions to the project.
+
+> Access to code repositories is gated on first earning trust through demonstrating domain expertise and understanding, and consistent engagement.
+>
+> -- <cite>aerynOS requirement for code contribution</cite>
+
+Before anyone is allowed access to contribute code to aerynOS repositories, they must first demonstrate a level of technical competence and understanding, along with a willingness to work within the aerynOS structure and policies. 
+
+Permission to submit code to our repositories is managed via Staff granting individuals "Trusted Contributor" status. 
+
 # LLM Contributions
 
-Contributions must not include content generated by large language models
-or other probabilistic tools like ChatGPT, Claude, and Copilot.
+Contributions must not include content generated by large language models or other probabilistic tools like ChatGPT, Claude, and Copilot.
 
 This policy exists due to
 
@@ -84,15 +91,10 @@ This policy exists due to
 - the potential negative influence of LLM-generated content on quality
 - potential copyright violations
 
-This ban of LLM-generated content applies to all parts of the projects,
-including, but not limited to, code, documentation, issues, and artworks.
-An exception applies for purely translating texts for issues and comments to
-English. We may make more exceptions for other accessibility-related uses.
+This ban of LLM-generated content applies to all parts of the projects, including, but not limited to, code, documentation, issues, and artworks. An exception applies for purely translating texts for issues and comments to English. We may make more exceptions for other accessibility-related uses.
 
 ## Project-related use of LLMs
 
 We heavily discourage the use of LLM chat bots as a replacement for reading aerynOS's documentation.
 
-Support requests referencing misleading or false LLM output relating to the
-project may be ignored, since it is a waste of time for us to "debug" where
-things went wrong based on this output before human support was sought.
+Support requests referencing misleading or false LLM output relating to the project may be ignored, since it is a waste of time for us to "debug" where things went wrong based on this output before human support was sought.
