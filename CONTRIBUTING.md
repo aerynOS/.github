@@ -68,17 +68,9 @@ Reviews may take some time depending on maintainer availability. Once your PR ha
 
 ## Trusted Contributor status
 
-The more you engage with the project, the more aerynOS Staff and Trusted Maintainers will be able to assess your capabilities against our prerequisite requirements for being able to formally submit code to our repositories.
+The goal of aerynOS is to build modern, ergonomic, and high-performance tooling & infrastructure for distribution engineering. We believe that for aerynOS to be successful, it should be built by people who understand and care about the work they are doing. We aim to make engaging with aerynOS as straightforward as possible.
 
-We believe that for aerynOS to be successful, it should be built by people who understand and care about the work they are doing. We aim to make engaging with aerynOS as straightforward as possible. However, we do have certain requirements to ensure the quality of code contributions to the project.
-
-> Access to code repositories is gated on first earning trust through demonstrating domain expertise and understanding, and consistent engagement.
->
-> -- <cite>aerynOS requirement for code contribution</cite>
-
-Before anyone is allowed access to contribute code to aerynOS repositories, they must first demonstrate a level of technical competence and understanding, along with a willingness to work within the aerynOS structure and policies. 
-
-Permission to submit code to our repositories is managed via Staff granting individuals "Trusted Contributor" status. 
+The more you engage with the project (e.g. via interacting through Issues, talking in our Zulip chat platform and engaging on our Discourse forum), a level of trust and respect will naturally develop. Individuals who work **with** aerynOS Staff & Trusted Maintainers and demonstrate that they are willing to work inside our existing policies and processes will be given a "Trusted Maintainer" role.
 
 # LLM Contributions
 
