@@ -70,7 +70,7 @@ Reviews may take some time depending on maintainer availability. Once your PR ha
 
 The goal of aerynOS is to build modern, ergonomic, and high-performance tooling & infrastructure for distribution engineering. We believe that for aerynOS to be successful, it should be built by people who understand and care about the work they are doing. We aim to make engaging with aerynOS as straightforward as possible.
 
-The more you engage with the project (e.g. via interacting through Issues, talking in our Zulip chat platform and engaging on our Discourse forum), a level of trust and respect will naturally develop. Individuals who work **with** aerynOS Staff & Trusted Maintainers and demonstrate that they are willing to work inside our existing policies and processes will be given a "Trusted Maintainer" role.
+The more you engage with the project (e.g. via interacting through Issues, talking in our Zulip chat platform and engaging on our Discourse forum), a level of trust and respect will naturally develop. Individuals who work **with** aerynOS Staff & Trusted Maintainers and demonstrate that they are willing to work inside our existing policies and processes will be given a Trusted Contributor role.
 
 # LLM Contributions
 
